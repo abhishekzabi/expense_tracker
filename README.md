@@ -195,6 +195,4 @@ WHERE t.is_deleted = 0
 ✅ **Core Logic:** Soft delete, relational sync, batch operations  
 ✅ **Backend Integration:** SQL JOINs, UUID management, local notifications  
 
-## License
 
-This project is part of a technical challenge for a job interview.
